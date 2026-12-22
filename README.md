@@ -33,8 +33,19 @@ carte({
 })
 ```
 
-## Install
+## Let an AI set it up
 
-Copy `SKILL.md` to `~/.claude/skills/carte-decision/`. Open `demo.html` to see the three cards without Claude.
+No need to know how to code. Give this message to an AI agent that can run commands on your computer, such as Claude Code or Codex:
+
+```text
+Set up https://github.com/MAt1l0rd/carte-decision on my computer.
+Read AGENTS.md in that project first and follow it. I am not a programmer.
+```
+
+It asks before installing anything, and leaves passwords and keys to you.
+
+## Install it yourself
+
+Copy `SKILL.md` and `carte.js` to `~/.claude/skills/carte-decision/`. Open `demo.html` to see the three cards without Claude.
 
 MIT licence.
