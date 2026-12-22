@@ -74,7 +74,7 @@ ${t.voir ? `<p class="vr">${ic("eye-check")}<span>Tu dois voir : ${e(t.voir)}</s
   const err = t => { $("cd-er").textContent = t; };
   const val = id => ($("cd-c-" + id) || {}).value?.trim() || "";
 
-  // Commandes : les {id} sont remplacés en direct par ce que Mateo tape dans les champs.
+  // Commandes : les {id} sont remplacés en direct par ce que l'utilisateur tape dans les champs.
   const remplir = () => E.forEach((t, i) => {
     if (!t.cmd) return;
     $("cd-e" + i).querySelector("pre").innerHTML = e(t.cmd).replace(/\{(\w+)\}/g, (m, id) => val(id) ? e(val(id)) : `<span class="vide">‹${e((C.find(c => c.id == id) || {}).label || id)}›</span>`);
